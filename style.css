@@ -1,0 +1,58 @@
+* {
+  margin: 0;
+  padding: 0.3rem;
+  box-sizing: border-box;
+}
+
+.container {
+  display: grid;
+  grid-template-areas:
+    "logo logo logo  navbar navbar navbar"
+    "header header header header header header"
+    "intro intro intro intro intro intro"
+    "box1 box1 box2 box2 box3 box3"
+    "foot foot foot foot foot foot";
+  gap: 0.7rem;
+}
+
+header {
+  background-color: purple;
+  grid-area: logo;
+  height: 4rem;
+}
+nav {
+  background-color: tomato;
+  grid-area: navbar;
+}
+.banner {
+  background-color: aquamarine;
+  grid-area: header;
+  height: 8rem;
+}
+.intro {
+  background-color: rgb(238, 241, 36);
+  grid-area: intro;
+  height: 6rem;
+}
+main {
+    height: 55vh;
+}
+
+.box1 {
+  background-color: #ba56f6;
+  grid-area: box1;
+}
+.box2 {
+  background-color: #ff6161;
+  grid-area: box2;
+}
+.box3 {
+  background-color: #505cca;
+  grid-area: box3;
+}
+footer {
+  background-color: rgb(36, 35, 35);
+  grid-area: foot;
+  height: 3rem;
+}
+
